@@ -1,1 +1,86 @@
-list
+### WCT version 1.6.1
+
+* Web Curator Tool User Manual for WCT version 1.6.1 (5.4MB PDF).
+* Web Curator Tool System Administrator Guide for WCT version 1.6.1 (570KB PDF).
+* Web Curator Tool Upgrade Guide for WCT version 1.6.1 (322KB PDF).
+* Web Curator Tool Data Dictionary for WCT version 1.6.1 (626KB PDF).
+
+***
+
+### WCT version 1.5.2
+
+* WCT Developers Guide.
+* Web Curator Tool User Manual for WCT version 1.5.2 (2.1MB PDF).
+* Web Curator Tool System Administrator Guide for WCT version 1.5.2 (620KB PDF).
+* Web Curator Tool Upgrade Guide for WCT version 1.5.2 (316KB PDF).
+* Web Curator Tool Data Dictionary for WCT version 1.5.2 (553KB PDF).
+
+***
+
+### WCT version 1.5.1
+
+* Web Curator Tool User Manual for WCT version 1.5.1 (2.07MB PDF).
+* Web Curator Tool System Administrator Guide for WCT version 1.5.1 (592KB PDF).
+* Web Curator Tool Upgrade Guide for WCT version 1.5.1 (337KB PDF).
+* Web Curator Tool Data Dictionary for WCT version 1.5.1 (544KB PDF).
+
+***
+
+### WCT version 1.5
+
+* Web Curator Tool User Manual for WCT version 1.5 (2.06MB PDF).
+* Web Curator Tool System Administrator Guide for WCT version 1.5 (524KB PDF).
+* Web Curator Tool Upgrade Guide for WCT version 1.5 (265KB PDF).
+* Web Curator Tool Data Dictionary for WCT version 1.5 (461KB PDF).
+
+***
+
+### WCT version 1.4.1
+
+* Web Curator Tool User Manual for WCT version 1.4.1 (2.04MB PDF).
+* Web Curator Tool System Administrator Guide for WCT version 1.4.1 (534KB PDF).
+* Web Curator Tool Upgrade Guide for WCT version 1.4.1 (270KB PDF).
+* Web Curator Tool Data Dictionary for WCT version 1.4.1 (496KB PDF).
+
+WCT version 1.4.0
+
+* Web Curator Tool User Manual for WCT version 1.4.0 (1.98MB PDF).
+* Web Curator Tool System Administrator Guide for WCT version 1.4.0 (533KB PDF).
+* Web Curator Tool Upgrade Guide for WCT version 1.4.0 (268KB PDF).
+* Web Curator Tool Data Dictionary for WCT version 1.4.0 (490KB PDF).
+
+***
+
+### WCT version 1.3.0
+
+* Web Curator Tool User Manual for WCT version 1.3.0 (1.97MB PDF).
+* Web Curator Tool System Administrator Guide for WCT version 1.3.0 (478KB PDF).
+* Web Curator Tool Upgrade Guide for WCT version 1.3.0 (264KB PDF).
+* Web Curator Tool Data Dictionary for WCT version 1.3.0 (484KB PDF).
+
+***
+
+### WCT version 1.2.7
+
+    Web Curator Tool User Manual for WCT version 1.2.7 (1.8MB PDF).
+    Web Curator Tool System Administrator Guide for WCT version 1.2.7 (16KB PDF).
+    Web Curator Tool Upgrade Guide for WCT version 1.2.7 (8KB PDF).
+    Web Curator Tool Data Dictionary for WCT version 1.2.7 (448KB PDF).
+
+***
+
+### WCT version 1.1
+
+* Web Curator Tool Quick Start Guide for WCT version 1.1 GA (852KB PDF).
+* Web Curator Tool System Administrator Guide for WCT version 1.1 GA (281KB PDF).
+* Web Curator Tool Data Dictionary for WCT version 1.1 GA (461KB PDF).
+* Tine Musek and Matjaz Kragelj from the National and University Library of Slovenia have contributed a Web Curator Tool Windows Installation Guide for WCT version 1.1 GA (957KB DOC).
+
+***
+
+### WCT version 1.0
+
+* Web Curator Tool System Administrator Guide for WCT version 1.0 (298KB PDF).
+* Web Curator Tool System Architecture for WCT version 1.0 (332KB PDF).
+* Web Curator Tool Data Model for WCT version 1.0 (51KB PDF).
+
