@@ -1,2 +1,2 @@
-* home
-* history
+* Home
+* Previous Versions
