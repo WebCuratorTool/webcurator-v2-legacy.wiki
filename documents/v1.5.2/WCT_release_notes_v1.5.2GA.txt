@@ -1,0 +1,35 @@
+Notes:
+Release 1.5.2 is primarily a maintenance update of the Web Curator Tool.
+It contains a number of bugfixes and enhancements.
+These are summarised in the list below. 
+Further details for each item can be found in the SourceForge Enhancement Tracker where relevant.
+-------------------------------------------------------------------------------------------------
+
+
+* SourceForge Ref: 3162584 - Fix bug where Targets with open schedules were erroneously going to completed status
+* SourceForge Ref: 3162582 - Fix problem with Illegal group reference error on review
+* SourceForge Ref: 3169679 - Add Rejection Reason functionality
+* SourceForge Ref: 3162580 - Fix bug where errors thrown when Re-start indexing used
+* SourceForge Ref: 3072266 - Implemented batch re-assignment of Target profiles to fix issues such as 'bad effect on Approved targets when profile is Disabled'.
+* SourceForge Ref: 2941648 - Add facility to reject harvests stuck in 'restart indexing'
+* SourceForge Ref: 2952587 - Approved targets should stay approved after profile edits - enhanced logic regarding Target state changes when editing profiles
+* SourceForge Ref: 2940542 - Seed URL too long for database column - column width increased
+* SourceForge Ref: 3162604 - By default checkProcessor bean will be disabled in harvest agent
+* SourceForge Ref: 3162649 - Property file update - to fix typographical error in das.properties file
+* SourceForge Ref: 3162600 - Date locale - bandwith settings bug
+* SourceForge Ref: 3025576 - Fix bug introduced by Endorse/unendorse actions in WCT version 1.5
+* SourceForge Ref: 3162610 - fix absolute paths coded into certain jsp and css files
+* SourceForge Ref: 2943743 - Fix bug causing error after approving a target in some circumstances
+* SourceForge Ref: 3006785 - Log IP address of harvested files to the crawl.log
+* SourceForge Ref: 3162609 - Disk check bean not checking correct partition
+* SourceForge Ref: 3162581 - Fix bug where URIListRegExpFilter not working in some profiles
+* SourceForge Ref: 2983692 - Correct the permission checking logic where users are allowed to create permission request templates
+* SourceForge Ref: 3162597 - Add 'view target instances' link to Target Action Column
+* SourceForge Ref: 2983693 - Add new field to Harvest Auths permissions tab to allow saving of permission responses
+* SourceForge Ref: 3016176 - Crawler Activity Report modifications - add filters
+* SourceForge Ref: 2970877 - Link to associated target instance records from Harvest History table and navigate back again
+* SourceForge Ref: 3097070 - Fix profile issues regarding redundant fields in DecideRules when setting scope
+* SourceForge Ref: <none, BL specific enhancement> - Switch Automated QA on/off on a per target basis
+* SourceForge Ref: <none, BL specific enhancement> - Allow the importing of missing content into a harvest via the wctaqa report
+* SourceForge Ref: <none, BL specific enhancement> - SOAP API call enhancements which allow automation of certain setup tasks from external applications
+

@@ -1,0 +1,26 @@
+
+
+The Web Curator Tool is a tool for managing the selective web harvesting process. It is designed for use in libraries by non-technical users, while allowing complete control of the harvesting process.
+
+Notes:
+Release 1.5 is the fourth major update of the Web Curator Tool. This release is mainly concerned
+with the optional integration of Wayback as an additional quality review tool, and the 
+simplification of system configuration using properties files; but also contains
+a small number of additional enhancements and bugfixes summarised in the list below. Further 
+details for each item can be found in the SourceForge Tracker.
+
+Changes:
+Enhancements:
+* Quality Review Update to use wayback (2807159)
+* Properties file for spring config (2807161)
+* Autopopulate dublin core title field from target title (2815658)
+* Target section multiple action on seeds (2811357)
+* Add Harvested link to list of quick links (SourceForge# 2811364)
+* Ability to submit to a Rosetta based archive
+
+Bugfixes:
+* Fixed issue 2815654: Reindexing fails
+* Fixed issue 2807164: MYSQL install file update
+* Fixed issue 2810210: Sub-group deletion exception
+* Fixed issue 2775423: Browse tool throwing exceptions with bad URI's
+
