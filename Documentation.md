@@ -1,5 +1,6 @@
 ### WCT version 1.6.1
 
+* [Web Curator Tool User Manual for WCT version 1.6.1](documents/WCT_User_Manual_v1.6.1.pdf)
 * Web Curator Tool User Manual for WCT version 1.6.1 (5.4MB PDF).
 * Web Curator Tool System Administrator Guide for WCT version 1.6.1 (570KB PDF).
 * Web Curator Tool Upgrade Guide for WCT version 1.6.1 (322KB PDF).
