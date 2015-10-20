@@ -2,7 +2,8 @@
 **1.6.1 GA**
 
 This version includes bugfixes and enhancements developed by the National Library of New Zealand between July and November 2013. This release streamlines the Webcurator workflow by adding date pickers for date fields; a heat map when scheduling harvests; harvest optimisation; Target description search and non-English character support. These features will benefit all existing WCT users and we recommend that users upgrade to 1.6.1 
-* Release Notes
+* [Release Notes](/DIA-NZ/webcurator/wiki/documents/v1.6.1/WCT_release_notes_v1.6.1GA.txt)
+* [Download](https://github.com/DIA-NZ/webcurator/releases/tag/1.6.1)
 
 ***
 ### 05 December 2012
