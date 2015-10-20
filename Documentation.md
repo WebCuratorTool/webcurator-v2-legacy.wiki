@@ -1,11 +1,9 @@
 ### WCT version 1.6.1
 
-* [Web Curator Tool User Manual for WCT version 1.6.1](/DIA-NZ/webcurator/wiki/documents/WCT_User_Manual_v1.6.1.pdf)
-* [[documents/WCT_User_Manual_v1.6.1.pdf]]
-* Web Curator Tool User Manual for WCT version 1.6.1 (5.4MB PDF).
-* Web Curator Tool System Administrator Guide for WCT version 1.6.1 (570KB PDF).
-* Web Curator Tool Upgrade Guide for WCT version 1.6.1 (322KB PDF).
-* Web Curator Tool Data Dictionary for WCT version 1.6.1 (626KB PDF).
+* [Web Curator Tool User Manual for WCT version 1.6.1](/DIA-NZ/webcurator/wiki/documents/v1.6.1/WCT_User_Manual_v1.6.1.pdf) (5.4MB PDF).
+* [Web Curator Tool System Administrator Guide for WCT version 1.6.1](/DIA-NZ/webcurator/wiki/documents/v1.6.1/WCT_System_Administrator_Guide_v1.6.1_onwards.pdf) (570KB PDF).
+* [Web Curator Tool Upgrade Guide for WCT version 1.6.1](/DIA-NZ/webcurator/wiki/documents/v1.6.1/WCT_Upgrade_Guide_v1.6.1.pdf) (322KB PDF).
+* [Web Curator Tool Data Dictionary for WCT version 1.6.1](/DIA-NZ/webcurator/wiki/documents/v1.6.1/WCT_Data_Dictionary_v1.6.1.pdf) (626KB PDF).
 
 ***
 
