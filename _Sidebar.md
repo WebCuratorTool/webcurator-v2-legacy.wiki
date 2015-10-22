@@ -1,4 +1,21 @@
 * [Home](https://github.com/DIA-NZ/webcurator/wiki)
+
+**About**
+* Overview
+* History
+* License
 * [Release History](https://github.com/DIA-NZ/webcurator/wiki/Release-History)
 * [Documentation](https://github.com/DIA-NZ/webcurator/wiki/Documentation)
+
+**3rd Party Integration**
+* Wayback
+* Rosetta DPS
+
+**Developers**
 * [Developer Notes](https://github.com/DIA-NZ/webcurator/wiki/Developer-Notes)
+
+**Support**
+* Troubleshooting
+* FAQ
+* Bug/Features
+* Contact
