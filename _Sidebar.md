@@ -1,7 +1,7 @@
 * [Home](https://github.com/DIA-NZ/webcurator/wiki)
 
 **About**
-* Overview
+* [Overview](https://github.com/DIA-NZ/webcurator/wiki/Overview)
 * [History](https://github.com/DIA-NZ/webcurator/wiki/History)
 * [License](https://github.com/DIA-NZ/webcurator/wiki/License)
 * [Release History](https://github.com/DIA-NZ/webcurator/wiki/Release-History)
