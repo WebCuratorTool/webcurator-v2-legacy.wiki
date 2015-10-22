@@ -2,8 +2,8 @@
 
 **About**
 * Overview
-* History
-* License
+* [History](https://github.com/DIA-NZ/webcurator/wiki/History)
+* [License](https://github.com/DIA-NZ/webcurator/wiki/License)
 * [Release History](https://github.com/DIA-NZ/webcurator/wiki/Release-History)
 * [Documentation](https://github.com/DIA-NZ/webcurator/wiki/Documentation)
 
