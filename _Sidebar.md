@@ -8,7 +8,7 @@
 * [Documentation](https://github.com/DIA-NZ/webcurator/wiki/Documentation)
 
 **3rd Party Integration**
-* Wayback
+* [Wayback](https://github.com/DIA-NZ/webcurator/wiki/Wayback-Integration)
 * Rosetta DPS
 
 **Developers**
