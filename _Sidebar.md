@@ -16,6 +16,6 @@
 
 **Support**
 * Troubleshooting
-* FAQ
+* [FAQ](https://github.com/DIA-NZ/webcurator/wiki/FAQ)
 * Bug/Features
 * [Contact](https://github.com/DIA-NZ/webcurator/wiki/Contact)
