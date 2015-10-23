@@ -18,4 +18,4 @@
 * Troubleshooting
 * FAQ
 * Bug/Features
-* Contact
+* [Contact](https://github.com/DIA-NZ/webcurator/wiki/Contact)
