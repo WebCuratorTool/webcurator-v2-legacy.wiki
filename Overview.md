@@ -29,10 +29,10 @@ The Web Curator Tool supports a harvesting workflow comprising a series of speci
 Most current web archiving activities rely heavily on the technical expertise of the harvest operators. The Web Curator Tool, on the other hand, makes harvesting the responsibility of users and subject experts (rather than engineers and system administrators) by handling automatically the technical details of web harvesting. The tool is designed to operate safely and effectively in an enterprise environment, where technical support staff can maintain it.
 
 ***
-
-[screen1]: images/screenshot_home.jpg "Home Screen"
-[[images/screenshot_home.jpg "Home Screen"]]
-
+## Screenshots
 ![Home Screen](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/screenshot_home.jpg "Home Screen")
-
-
+![Harvest Authorisations](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/screenshot_HA.jpg "Harvest Authorisations")
+![Harvester Configurations](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/screenshot_HC.jpg "Harvester Configurations")
+![Target](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/screenshots_Targets.jpg "A Target")
+![Target Instances](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/screenshot_TI.jpg "Target Instances")
+![Target Summary](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/screenshot_TIs.jpg "Target Summary")
