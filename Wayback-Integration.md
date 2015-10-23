@@ -17,6 +17,7 @@ The OpenWayback Wiki contains a useful [install guide](https://github.com/iipc/o
 
 Once you have the tool running in Tomcat and can see the homepage in your browser then you are ready to configure the interaction with WCT.
 
-
+![Wayback Screenshot](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/Wayback_home.JPG "Wayback home page")
+![OpenWayback Screenshot](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/OpenWayback_home.JPG "OpenWayback home page")
 
 
