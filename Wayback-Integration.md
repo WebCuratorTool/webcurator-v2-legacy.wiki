@@ -74,7 +74,7 @@ waybackIndexer.waybackFailedFolder=/wct/wayback/index-data/failed
 </bean>
 ```
 
-Inside our common location Wayback will create the following folder structure
+Inside our common location Wayback will create the following folder structure. **/index-data/merged/** is where the completed indexes are stored. Their file names exactly match the name of their corresponding warc/arc file, including the extension.
 ```
 file-db/db
 file-db/incoming
@@ -84,4 +84,25 @@ index-data/failed
 index-data/incoming
 index-data/merged
 index-data/queue
+index-data/tmp
 ```
+
+## Wayback as a Review Tool in WCT
+In order to use Wayback as a review tool inside WCT, there are some more configuration changes. Firstly take note of the url that Wayback is running from inside Tomcat. This should match the wayback.urlprefix property we saw above in wayback.xml.
+In our example it is http://localhost:8080/wayback/.
+
+* Open your wct-core.properties file and make the following changes. Located in **/<_path to tomcat_>/webapps/wct/WEB-INF/classes/**
+```
+harvestResourceUrlMapper.urlMap=http://localhost:8080/wayback/{$ArcHarvestResource.FileDate}/{$HarvestResource.Name}
+qualityReviewToolController.enableBrowseTool=true
+qualityReviewToolController.enableAccessTool=true
+qualityReviewToolController.archiveUrl=http://localhost:8080/wayback/*/
+```
+
+
+## Testing
+Once you have restarted Tomcat, schedule a harvest to test the integration. 
+* When the harvest is completed, you should see it's warc/arc file copied to **/wct/wayback/store**
+* When the indexing is complete, you should see the index file in **/wct/wayback/index-data/merged**
+* Inside WCT - Under the 'Harvest Results' tab, 'Review' your completed harvest.
+* Choose the option to 'Review in Access Tool'
