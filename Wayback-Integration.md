@@ -73,3 +73,15 @@ waybackIndexer.waybackFailedFolder=/wct/wayback/index-data/failed
     </property>
 </bean>
 ```
+
+Inside our common location Wayback will create the following folder structure
+```
+file-db/db
+file-db/incoming
+file-db/state
+index
+index-data/failed
+index-data/incoming
+index-data/merged
+index-data/queue
+```
