@@ -1,6 +1,6 @@
 The Web Curator Tool is able to archive harvests to the Rosetta Digital Preservation System (DPS). The National Library of New Zealand currently uses Rosetta DPS for archiving their harvests from WCT.
 
-All configuration for this integration is inside wct-das.properties. Located in /<>
+All configuration for this integration is inside wct-das.properties. Located in **/<_path to tomcat_>/webapps/wct-store/WEB-INF/classes/**
 * First enable Rosetta DPS archiving
 ```
 # The archive type to use for this installation (one of: fileArchive, omsArchive, dpsArchive).
