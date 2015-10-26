@@ -21,3 +21,55 @@ Once you have the tool running in Tomcat and can see the homepage in your browse
 ![OpenWayback Screenshot](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/OpenWayback_home.JPG "OpenWayback home page")
 
 
+## Configuration
+(_Please note: from here forward any reference to Wayback applies to OpenWayback and Wayback_).
+
+The easiest configuration to get WCT and Wayback working together is to leave Wayback with its default setting of indexing using BDB (instead of CDX). As Wayback indexes by watching a folder for new files, we need to configure WCT to copy new harvests to a common location between the two. Note you don't have to move where WCT is storing your harvests, this is an extra location common to WCT and Wayback.
+
+* In this example our common location will be **/wct/wayback/**
+* WCT will copy our warc/arc files to **/wct/wayback/store/**, and Wayback will be watching this folder for any new files to index
+* The indexes that Wayback creates will be in **/wct/wayback/index-data/merged/**
+* Shut down Tomcat
+* Open your wct-das.properties file and make the following changes. Located in **/<_path to tomcat_>/webapps/wct-store/WEB-INF/classes/**
+
+```
+#WaybackIndexer
+# Enable this indexer
+waybackIndexer.enabled=true
+# Frequency of checks on the merged folder (milliseconds)
+waybackIndexer.waittime=1000
+# Time to wait for the file to be indexed before giving up (milliseconds)
+waybackIndexer.timeout=300000
+# Location of the folder Wayback is watching for auto indexing
+waybackIndexer.waybackInputFolder=/wct/wayback/store
+# Location of the folder where Wayback places merged indexes
+waybackIndexer.waybackMergedFolder=/wct/wayback/index-data/merged
+# Location of the folder where Wayback places failed indexes
+waybackIndexer.waybackFailedFolder=/wct/wayback/index-data/failed
+```
+* Open your wayback.xml file and change the wayback.basedir path. Located in **/<_path to tomcat_>/webapps/wayback/WEB-INF/**
+
+```XML
+<bean class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+    <property name="properties">
+      <value>
+        wayback.basedir=/wct/wayback
+        wayback.urlprefix=http://localhost:8080/wayback/
+      </value>
+    </property>
+</bean>
+```
+* Open your BDBCollection.xml file and change the prefix property. Located in **/<_path to tomcat_>/webapps/wayback/WEB-INF/**
+```XML
+<bean id="datadirs" class="org.springframework.beans.factory.config.ListFactoryBean">
+    <property name="sourceList">
+      <list>
+        <bean class="org.archive.wayback.resourcestore.resourcefile.DirectoryResourceFileSource">
+          <property name="name" value="files1" />
+          <property name="prefix" value="${wayback.basedir}/store/" />
+          <property name="recurse" value="false" />
+        </bean>
+      </list>
+    </property>
+</bean>
+```
