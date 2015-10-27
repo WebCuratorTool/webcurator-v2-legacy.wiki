@@ -92,5 +92,8 @@ In the event that multiple targetDCTypes are added (as per above), then they nee
 </bean>
 ```
 
+***
+
+Please visit the [FAQ](https://github.com/DIA-NZ/webcurator/wiki/FAQ) and troubleshooting pages for any further assistance.
 
 
