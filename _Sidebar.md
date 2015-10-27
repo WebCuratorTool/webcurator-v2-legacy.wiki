@@ -9,7 +9,7 @@
 
 **3rd Party Integration**
 * [Wayback](https://github.com/DIA-NZ/webcurator/wiki/Wayback-Integration)
-* Rosetta DPS
+* [Rosetta DPS](https://github.com/DIA-NZ/webcurator/wiki/Rosetta-DPS-Configuration)
 
 **Developers**
 * [Developer Notes](https://github.com/DIA-NZ/webcurator/wiki/Developer-Notes)
