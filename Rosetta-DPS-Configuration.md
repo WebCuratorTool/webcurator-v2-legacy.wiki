@@ -61,8 +61,13 @@ dpsArchive.htmlSerials.materialFlowIds=52063,52073
 ```
 dpsArchive.htmlSerials.ieEntityTypes=HTMLSerialIE,HTMLMonographIE
 ```
+
 ***
+### User Interface adjustment
 In the event that multiple targetDCTypes are added (as per above), then they need to be made available through the User Interface.
+
+![Target Types Screenshot](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/screenshot_TargetType.jpg "Target DC Types List")
+
 * Configuration for this list of types is inside wct-core-lists.xml. Located in **/<_path to tomcat_>/webapps/wct/WEB-INF/classes/**
 * The value should matched the targetDCType set in wct-das.properties.
 ```XML
