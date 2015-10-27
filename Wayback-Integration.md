@@ -104,5 +104,11 @@ qualityReviewToolController.archiveUrl=http://localhost:8080/wayback/*/
 Once you have restarted Tomcat, schedule a harvest to test the integration. 
 * When the harvest is completed, you should see it's warc/arc file copied to **/wct/wayback/store**
 * When the indexing is complete, you should see the index file in **/wct/wayback/index-data/merged**
-* Inside WCT - Under the 'Harvest Results' tab, 'Review' your completed harvest.
-* Choose the option to 'Review in Access Tool'
+* Inside WCT - Under the 'Harvest Results' tab for a Target Instance, 'Review' your completed harvest.
+![Target Instance - Harvest Results screenshot](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/screenshot_TI_HarvestResults.JPG "Target Instance - Harvest Results")
+* Choose the option to 'Review in Access Tool' to view the harvest in Wayback
+![Target Instance - Review Tools screenshot](https://raw.githubusercontent.com/wiki/DIA-NZ/webcurator/images/screenshot_TI_ReviewTools.JPG "Target Instance - Review Tools")
+
+***
+
+Please visit the [FAQ](https://github.com/DIA-NZ/webcurator/wiki/FAQ) and troubleshooting pages for any further assistance.
