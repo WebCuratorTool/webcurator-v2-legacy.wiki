@@ -49,23 +49,43 @@ URLs that WCT Core would use to display the custom deposit form for each of the 
 * If WCT Core and WCT Digital Asset Store are deployed in the same Tomcat instance, use a relative URL.
 * If they are deployed in different machines or Tomcat instances, use absolute URL based on WCT DAS' host/port.
 ```
-dpsArchive.htmlSerials.customDepositFormURLs=/wct-store/customDepositForms/rosetta_custom_deposit_form.jsp,/wct-store/customDepositForms/rosetta_custom_deposit_form.jsp
+dpsArchive.htmlSerials.customDepositFormURLs=/wct-store/customDepositForms/rosetta_custom_deposit_form.jsp
 ```
 
 * The material flow ID for each of the target types, separated by comma. There should be one entry for each target type defined above.
 ```
-dpsArchive.htmlSerials.materialFlowIds=52063,52063
+dpsArchive.htmlSerials.materialFlowIds=52063,52073
 ```
 
 * The IE Entity Type for each of the target types, separated by comma. There should be one entry for each target type defined above.
 ```
-dpsArchive.htmlSerials.ieEntityTypes=HTMLSerialIE,HTMLSerialIE
+dpsArchive.htmlSerials.ieEntityTypes=HTMLSerialIE,HTMLMonographIE
 ```
-
-
-
-
-
+***
+In the event that multiple targetDCTypes are added (as per above), then they need to be made available through the User Interface.
+* Configuration for this list of types is inside wct-core-lists.xml. Located in **/<_path to tomcat_>/webapps/wct/WEB-INF/classes/**
+* The value should matched the targetDCType set in wct-das.properties.
+```XML
+<bean id="dublinCoreTypesList" class="org.webcurator.core.common.WCTTreeSet" abstract="false" singleton="true" lazy-init="default" autowire="default"	dependency-check="default">
+    <constructor-arg index="0" type="java.util.List">
+      <list>
+        <value></value>
+        <value>Collection</value>
+        <value>Image</value>
+        <value>Interactive Resource</value>
+        <value>Moving Image</value>
+        <value>Software</value>
+        <value>Sound</value>
+        <value>Text</value>
+        <value>eSerial</value>
+        <value>eMonograph</value>
+      </list>
+    </constructor-arg>
+    <constructor-arg index="1" type="int">
+      <value>50</value>
+    </constructor-arg>
+</bean>
+```
 
 
 
