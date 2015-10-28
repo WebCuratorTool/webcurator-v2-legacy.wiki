@@ -12,3 +12,9 @@ A: Check that you have assigned a Role with the Login permission to your new Use
 
 ***
 **Q: How do I change where my harvests are being stored?**
+
+A: Your harvest collection is stored by the WCT-Store module. The location of this store can by set via the wct-das.properties file, located in /<path to tomcat>/webapps/wct-store/WEB-INF/classes/. Each harvest is stored in a folder with the Target Instance number. Please note warc/arc files are only transferred here after the harvest has been completed.
+```
+# the base directory for the arc store
+arcDigitalAssetStoreService.baseDir=C:/wct/store
+```
