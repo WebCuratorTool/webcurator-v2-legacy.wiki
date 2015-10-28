@@ -18,3 +18,8 @@ A: Your harvest collection is stored by the WCT-Store module. The location of th
 # the base directory for the arc store
 arcDigitalAssetStoreService.baseDir=C:/wct/store
 ```
+
+***
+**Q: Why isn't WCT using Heritrix 3.x?**
+
+A: Unfortunately the time hasn't been taken to keep WCT up to date with the later versions of Heritrix. While the later versions do offer many benefits and enhancements/fixes, the architecture and implementation of Heritrix has changed significantly since v3. To allow WCT to use Heritrix v3.x will require major architectural changes to large components of WCT's codebase.
