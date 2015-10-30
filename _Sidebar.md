@@ -15,7 +15,7 @@
 * [Developer Notes](https://github.com/DIA-NZ/webcurator/wiki/Developer-Notes)
 
 **Support**
-* Troubleshooting
+* [Troubleshooting](https://github.com/DIA-NZ/webcurator/wiki/Troubleshooting)
 * [FAQ](https://github.com/DIA-NZ/webcurator/wiki/FAQ)
 * Bug/Features
 * [Contact](https://github.com/DIA-NZ/webcurator/wiki/Contact)
