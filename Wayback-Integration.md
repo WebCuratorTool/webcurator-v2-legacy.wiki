@@ -111,4 +111,4 @@ Once you have restarted Tomcat, schedule a harvest to test the integration.
 
 ***
 
-Please visit the [FAQ](https://github.com/DIA-NZ/webcurator/wiki/FAQ) and troubleshooting pages for any further assistance.
+Please visit the [FAQ](https://github.com/DIA-NZ/webcurator/wiki/FAQ), [troubleshooting](https://github.com/DIA-NZ/webcurator/wiki/Troubleshooting), and [documentation](https://github.com/DIA-NZ/webcurator/wiki/Documentation) pages for any further assistance.
