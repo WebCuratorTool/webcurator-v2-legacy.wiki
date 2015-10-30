@@ -1,2 +1,2 @@
-Refer to user manual and sys admin guide
-also check Tomcat logs
+* Refer to current [User Manual](https://github.com/DIA-NZ/webcurator/wiki/Documentation) and [System Administrator Guide](https://github.com/DIA-NZ/webcurator/wiki/Documentation).
+* Check Tomcat logs for errors or warnings.
