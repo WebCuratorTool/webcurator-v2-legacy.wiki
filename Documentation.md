@@ -17,7 +17,7 @@
 
 ### WCT version 1.5.2
 
-* [Web Curator Tool Developers Guide for WCT version 1.5.2](/DIA-NZ/webcurator/wiki/documents/v1.6.1/WCT_Developers_Guide_v1.5.2.pdf) (1.6MB PDF).
+* [Web Curator Tool Developers Guide for WCT version 1.5.2](/DIA-NZ/webcurator/wiki/documents/v1.5.2/WCT_Developers_Guide_v1.5.2.pdf) (1.6MB PDF).
 * [Web Curator Tool User Manual for WCT version 1.5.2](/DIA-NZ/webcurator/wiki/documents/v1.5.2/WCT_User_Manual_v1.5.2.pdf) (2.1MB PDF).
 * [Web Curator Tool System Administrator Guide for WCT version 1.5.2](/DIA-NZ/webcurator/wiki/documents/v1.5.2/WCT_System_Administrator_Guide_v1.5.2.pdf) (620KB PDF).
 * [Web Curator Tool Upgrade Guide for WCT version 1.5.2](/DIA-NZ/webcurator/wiki/documents/v1.5.2/WCT_Upgrade_Guide_v1.5.2.pdf) (316KB PDF).
