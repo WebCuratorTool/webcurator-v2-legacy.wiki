@@ -1,13 +1,13 @@
 ##### Sections
-* Introduction
-* Getting started with development
-* Build configuration files
-* Building the project
-* Running without an external web application container
-* Running WCT Core without an external database and web application container
-* Oracle database + Jetty
-* Changes to build process for previous developers
-* New to Maven?
+* [Introduction](#introduction)
+* [Getting started with development](#getting-started-with-development)
+* [Build configuration files](#build-configuration-files)
+* [Building the project](#building-the-project)
+* [Running without an external web application container](#running-without-an-external-web-application-container)
+* [Running WCT Core without an external database and web application container](#running-wct-core-without-an-external-database-and-web-application-container)
+* [Oracle database + Jetty](#oracle-database--jetty)
+* [Changes to build process for previous developers](#changes-to-build-process-for-previous-developers)
+* [New to Maven?](#new-to-maven)
 
 ***
 
