@@ -13,7 +13,7 @@
 
 **Developers**
 * [Developer Notes](https://github.com/DIA-NZ/webcurator/wiki/Developer-Notes)
-* [Getting Started](https://github.com/DIA-NZ/webcurator/wiki/Developer-Getting-Started)
+* [Getting Started](https://github.com/DIA-NZ/webcurator/wiki/Getting-Started)
 
 **Support**
 * [Troubleshooting](https://github.com/DIA-NZ/webcurator/wiki/Troubleshooting)
