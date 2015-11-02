@@ -12,7 +12,7 @@
 * [Rosetta DPS](https://github.com/DIA-NZ/webcurator/wiki/Rosetta-DPS-Configuration)
 
 **Developers**
-* [Developer Notes](https://github.com/DIA-NZ/webcurator/wiki/Developer-Notes)
+* [Developer Overview](https://github.com/DIA-NZ/webcurator/wiki/Developer-Overview)
 * [Getting Started](https://github.com/DIA-NZ/webcurator/wiki/Getting-Started)
 
 **Support**
