@@ -1,3 +1,11 @@
+### 15 March 2016
+**1.6.2 GA**
+
+This version includes bugfixes developed by the National Library of New Zealand between June 2015 and March 2016. This release fixes bugs relating to indexing, pruning and importing, duplicate schedules and more. The changes will benefit all existing WCT users and we recommend that users upgrade to 1.6.2 
+* [Release Notes](/DIA-NZ/webcurator/wiki/documents/v1.6.2/WCT_release_notes_v1.6.2GA.txt)
+* [Download](https://github.com/DIA-NZ/webcurator/releases/tag/1.6.2)
+
+***
 ### 9 May 2014
 **1.6.1 GA**
 
