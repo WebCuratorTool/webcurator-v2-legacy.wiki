@@ -82,6 +82,12 @@ Specify the following command line when starting all of the projects (note below
 ```
 mvn jetty:run -Dcore.port=8080 -Dagent.port=8081 -Ddas.port=8082 -P<databaseType>
 ```
+
+To also stop the container with the jetty plugin, add these additional arguments:
+```
+mvn jetty:run -Dcore.port=8080 -Dagent.port=8081 -Ddas.port=8082 -Dcore.stopKey=stop_wct_core -Dcore.stopPort=8090 -Ddas.stopKey=stop_wct_store -Ddas.stopPort=8092 -Dagent.stopKey=stop_h3 -Dagent.stopPort=8091 -P<databaseType>
+mvn jetty:stop -Dcore.port=8080 -Dagent.port=8081 -Ddas.port=8082 -Dcore.stopKey=stop_wct_core -Dcore.stopPort=8090 -Ddas.stopKey=stop_wct_store -Ddas.stopPort=8092 -Dagent.stopKey=stop_h3 -Dagent.stopPort=8091 -P<databaseType>
+```
 	
 Note that for wct-harvest-agent and wct-store, you will see a warning that a profile couldn't be activated.
 This is not important.  
